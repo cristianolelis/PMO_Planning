@@ -1,4 +1,4 @@
-# Gerador EAP — Planejamento de Projetos de Engenharia
+# PMO Planning — Planejamento de Projetos de Engenharia
 
 Aplicação web (HTML + JavaScript, sem servidor) que transforma a **documentação de referência de um projeto** — proposta técnica, contrato, termo de referência ou edital — em uma **Estrutura Analítica do Projeto (EAP) segundo as boas práticas do PMBOK**, pronta para abrir no **Microsoft Project**.
 
